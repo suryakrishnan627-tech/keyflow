@@ -1,5 +1,7 @@
 # Keyflow — typing speed test
 
+**Live:** https://suryakrishnan627-tech.github.io/keyflow/
+
 A fast, minimal typing test built with React, Vite, Tailwind CSS v4, GSAP, Recharts and Lucide icons. All statistics live in `localStorage`; there is no backend.
 
 ## Run it
@@ -12,6 +14,16 @@ npm run build    # production build in dist/
 ```
 
 Requires Node 20+.
+
+## Deploying to GitHub Pages
+
+The site is served from the `gh-pages` branch, which holds the contents of `dist/`. `vite.config.js` uses `base: './'` and the app uses hash routes, so the build works under the `/keyflow/` subpath.
+
+```bash
+npm run build
+cd dist && touch .nojekyll && git init -b gh-pages && git add -A && git commit -m "Deploy" \
+  && git push -f https://github.com/suryakrishnan627-tech/keyflow.git gh-pages
+```
 
 ## Features
 
